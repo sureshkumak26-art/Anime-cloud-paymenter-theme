@@ -1,7 +1,8 @@
-<div class="container flex flex-col gap-12 pb-16 pt-6">
+<div class="container flex flex-col gap-14 pb-20 pt-6">
     <section class="anime-hero anime-fade-up">
         <div class="anime-grid absolute inset-0"></div>
-        <div class="relative z-10 grid items-center gap-10 px-6 py-14 sm:px-10 sm:py-20 lg:grid-cols-[1.15fr_.85fr] lg:px-16">
+        <div class="anime-hero-orb" aria-hidden="true"></div>
+        <div class="relative z-10 grid items-center gap-10 px-6 py-14 sm:px-10 sm:py-20 lg:grid-cols-[1.12fr_.88fr] lg:px-16">
             <div class="flex flex-col items-start gap-6">
                 <span class="anime-eyebrow"><span class="anime-dot"></span>{{ theme('hero_badge', 'NEXT-GEN CLOUD INFRASTRUCTURE') }}</span>
                 <h1 class="anime-title">{{ theme('hero_title', 'POWER BEYOND') }} <span class="anime-gradient-text">HOSTING.</span></h1>
@@ -11,94 +12,87 @@
                     <a href="{{ route('login') }}" class="anime-outline-cta">{{ __('navigation.login') }}</a>
                 </div>
                 <div class="mt-3 flex flex-wrap gap-x-6 gap-y-3 text-xs font-semibold tracking-wide text-slate-400">
-                    <span class="flex items-center gap-2"><span class="anime-dot"></span> CLOUD-READY INFRASTRUCTURE</span>
-                    <span>NVMe PERFORMANCE</span>
-                    <span>24/7 CUSTOMER PORTAL</span>
+                    <span class="flex items-center gap-2"><span class="anime-dot"></span> SIMPLE SERVICE MANAGEMENT</span>
+                    <span>FLEXIBLE CLOUD PLANS</span>
+                    <span>SECURE CUSTOMER PORTAL</span>
                 </div>
             </div>
 
-            <div class="anime-glass relative mx-auto w-full max-w-md p-5 sm:p-6">
-                <div class="mb-6 flex items-center justify-between border-b border-white/10 pb-4">
-                    <div>
-                        <p class="text-xs font-bold uppercase tracking-[.2em] text-slate-400">Anime Cloud / Control</p>
-                        <p class="mt-1 text-lg font-extrabold text-white">Infrastructure overview</p>
-                    </div>
-                    <span class="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 text-xs font-bold text-emerald-300">SYSTEM ONLINE</span>
+            <div class="anime-console relative mx-auto w-full max-w-md">
+                <div class="anime-console-top">
+                    <div class="flex items-center gap-2"><span class="anime-window-dot"></span><span class="anime-window-dot"></span><span class="anime-window-dot"></span></div>
+                    <span class="text-[.65rem] font-bold tracking-[.2em] text-slate-400">CLOUD / OVERVIEW</span>
+                    <span class="anime-live"><span class="anime-dot"></span> READY</span>
                 </div>
-                <div class="grid grid-cols-2 gap-3">
-                    <div class="rounded-xl border border-white/10 bg-slate-950/40 p-4">
-                        <div class="anime-feature-icon mb-4"><x-ri-cloud-line class="size-6" /></div>
-                        <p class="text-xs text-slate-400">Cloud platform</p>
-                        <p class="mt-1 text-lg font-bold text-white">Ready</p>
+                <div class="p-5 sm:p-6">
+                    <div class="mb-5 flex items-center justify-between">
+                        <div><p class="text-xs font-semibold uppercase tracking-[.18em] text-slate-400">Your infrastructure</p><p class="mt-1 text-xl font-black text-white">Everything in one place.</p></div>
+                        <div class="anime-console-symbol"><x-ri-cloud-line class="size-6" /></div>
                     </div>
-                    <div class="rounded-xl border border-white/10 bg-slate-950/40 p-4">
-                        <div class="anime-feature-icon mb-4"><x-ri-cpu-line class="size-6" /></div>
-                        <p class="text-xs text-slate-400">Compute</p>
-                        <p class="mt-1 text-lg font-bold text-white">High speed</p>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="anime-console-tile"><div class="anime-feature-icon mb-4"><x-ri-server-line class="size-5" /></div><p class="text-xs text-slate-400">Compute</p><p class="mt-1 font-bold text-white">Cloud servers</p></div>
+                        <div class="anime-console-tile"><div class="anime-feature-icon mb-4"><x-ri-database-2-line class="size-5" /></div><p class="text-xs text-slate-400">Storage</p><p class="mt-1 font-bold text-white">Fast storage</p></div>
+                        <div class="anime-console-tile"><div class="anime-feature-icon mb-4"><x-ri-shield-check-line class="size-5" /></div><p class="text-xs text-slate-400">Account</p><p class="mt-1 font-bold text-white">Protected access</p></div>
+                        <div class="anime-console-tile"><div class="anime-feature-icon mb-4"><x-ri-customer-service-2-line class="size-5" /></div><p class="text-xs text-slate-400">Help</p><p class="mt-1 font-bold text-white">Customer support</p></div>
                     </div>
-                    <div class="rounded-xl border border-white/10 bg-slate-950/40 p-4">
-                        <div class="anime-feature-icon mb-4"><x-ri-database-2-line class="size-6" /></div>
-                        <p class="text-xs text-slate-400">Storage</p>
-                        <p class="mt-1 text-lg font-bold text-white">NVMe</p>
-                    </div>
-                    <div class="rounded-xl border border-white/10 bg-slate-950/40 p-4">
-                        <div class="anime-feature-icon mb-4"><x-ri-shield-check-line class="size-6" /></div>
-                        <p class="text-xs text-slate-400">Protection</p>
-                        <p class="mt-1 text-lg font-bold text-white">Built in</p>
-                    </div>
-                </div>
-                <div class="mt-4 rounded-xl border border-teal-300/15 bg-teal-300/[.06] p-4">
-                    <div class="flex items-center justify-between text-xs font-semibold text-slate-300">
-                        <span>DEPLOYMENT EXPERIENCE</span><span class="text-teal-300">STREAMLINED</span>
-                    </div>
-                    <div class="mt-3 h-1.5 overflow-hidden rounded-full bg-slate-700"><div class="h-full w-4/5 rounded-full bg-gradient-to-r from-teal-400 to-cyan-300"></div></div>
+                    <div class="anime-console-foot"><span class="text-xs font-semibold text-slate-300">A clearer way to manage hosting</span><span class="text-xs font-bold text-teal-300">BUILT FOR YOU ↗</span></div>
                 </div>
             </div>
         </div>
     </section>
 
     <section id="cloud-plans" class="scroll-mt-24">
-        <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
-            <div>
-                <p class="anime-section-kicker">Find your platform</p>
-                <h2 class="mt-2 text-3xl font-black tracking-tight text-white sm:text-4xl">{{ __('services.services') }}</h2>
-                <p class="mt-2 max-w-2xl text-sm leading-6 text-slate-400">Choose the cloud service that fits your project and get started in a few steps.</p>
-            </div>
-            <span class="rounded-full border border-white/10 bg-white/[.03] px-3 py-2 text-xs font-semibold text-slate-400">{{ count($categories) }} SERVICE CATEGORIES</span>
+        <div class="anime-section-heading mb-7">
+            <div><p class="anime-section-kicker">Explore our services</p><h2 class="mt-2 text-3xl font-black tracking-tight text-white sm:text-4xl">{{ __('services.services') }}</h2><p class="mt-2 max-w-2xl text-sm leading-6 text-slate-400">Choose a category to find the right service for your project.</p></div>
+            <span class="anime-count-pill">{{ count($categories) }} CATEGORIES</span>
         </div>
 
         @if (count($categories))
             <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
                 @foreach ($categories as $category)
-                    <article class="anime-category flex min-w-0 flex-col p-5">
+                    <article class="anime-category group flex min-w-0 flex-col p-5">
                         @if ($category->image)
-                            <img src="{{ Storage::url($category->image) }}" alt="{{ $category->name }}" loading="lazy" class="mb-5 {{ theme('small_images', false) ? 'h-16 w-16 object-cover' : 'aspect-[16/9] w-full object-cover' }} rounded-xl border border-white/10">
+                            <div class="anime-category-image-wrap mb-5">
+                                <img src="{{ Storage::url($category->image) }}" alt="{{ $category->name }}" loading="lazy" class="{{ theme('small_images', false) ? 'h-16 w-16 object-cover' : 'aspect-[16/9] w-full object-cover' }} rounded-xl">
+                            </div>
                         @else
-                            <div class="anime-feature-icon mb-5"><x-ri-cloud-line class="size-6" /></div>
+                            <div class="anime-category-placeholder mb-5"><x-ri-cloud-line class="size-7" /></div>
                         @endif
-                        <h3 class="text-xl font-extrabold text-white">{{ $category->name }}</h3>
-                        @if(theme('show_category_description', true) && $category->description)
-                            <article class="prose prose-invert mt-2 max-w-none text-sm text-slate-400">{!! $category->description !!}</article>
-                        @endif
-                        <a href="{{ route('category.show', ['category' => $category->slug]) }}" wire:navigate class="anime-outline-cta mt-6 w-full">
-                            {{ __('common.button.view_all') }} <x-ri-arrow-right-line class="ml-2 size-4" />
+                        <div class="flex-1">
+                            <h3 class="text-xl font-extrabold text-white">{{ $category->name }}</h3>
+                            @if(theme('show_category_description', true) && $category->description)
+                                <div class="prose prose-invert mt-2 max-w-none text-sm text-slate-400">{!! $category->description !!}</div>
+                            @else
+                                <p class="mt-2 text-sm leading-6 text-slate-400">Explore available plans and find the right fit for your needs.</p>
+                            @endif
+                        </div>
+                        <a href="{{ route('category.show', ['category' => $category->slug]) }}" wire:navigate class="anime-category-link mt-6">
+                            <span>{{ __('common.button.view_all') }}</span><x-ri-arrow-right-line class="size-5 transition-transform group-hover:translate-x-1" />
                         </a>
                     </article>
                 @endforeach
             </div>
         @else
-            <div class="anime-glass p-8 text-center">
+            <div class="anime-empty-state p-9 text-center">
                 <div class="anime-feature-icon mx-auto"><x-ri-server-line class="size-6" /></div>
-                <h3 class="mt-4 text-lg font-bold text-white">Cloud plans are being prepared</h3>
+                <h3 class="mt-4 text-lg font-bold text-white">Services are being prepared</h3>
                 <p class="mt-2 text-sm text-slate-400">Please check back soon or contact our support team.</p>
             </div>
         @endif
     </section>
 
-    <section class="grid gap-4 md:grid-cols-3">
-        <div class="anime-glass p-5"><div class="anime-feature-icon mb-4"><x-ri-zap-line class="size-6" /></div><h3 class="font-bold text-white">Performance first</h3><p class="mt-2 text-sm leading-6 text-slate-400">A clean, focused interface designed to make choosing and managing services feel fast.</p></div>
-        <div class="anime-glass p-5"><div class="anime-feature-icon mb-4"><x-ri-lock-2-line class="size-6" /></div><h3 class="font-bold text-white">Secure account access</h3><p class="mt-2 text-sm leading-6 text-slate-400">Use Paymenter's existing authentication, checkout and account protections.</p></div>
-        <div class="anime-glass p-5"><div class="anime-feature-icon mb-4"><x-ri-customer-service-2-line class="size-6" /></div><h3 class="font-bold text-white">Customer support</h3><p class="mt-2 text-sm leading-6 text-slate-400">Your customer portal stays connected to Paymenter's service and billing workflows.</p></div>
+    <section class="anime-benefits">
+        <div class="mb-7"><p class="anime-section-kicker">A better hosting experience</p><h2 class="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">Everything you need. Nothing you don't.</h2></div>
+        <div class="grid gap-4 md:grid-cols-3">
+            <article class="anime-benefit-card"><div class="anime-feature-icon mb-4"><x-ri-zap-line class="size-6" /></div><h3 class="font-bold text-white">Straightforward setup</h3><p class="mt-2 text-sm leading-6 text-slate-400">Find a service, choose a plan and follow the familiar Paymenter checkout process.</p></article>
+            <article class="anime-benefit-card"><div class="anime-feature-icon mb-4"><x-ri-layout-grid-line class="size-6" /></div><h3 class="font-bold text-white">One customer portal</h3><p class="mt-2 text-sm leading-6 text-slate-400">Keep your services, invoices and account details together in your customer area.</p></article>
+            <article class="anime-benefit-card"><div class="anime-feature-icon mb-4"><x-ri-customer-service-2-line class="size-6" /></div><h3 class="font-bold text-white">Help when you need it</h3><p class="mt-2 text-sm leading-6 text-slate-400">Use the support options provided by the store to get help with your services.</p></article>
+        </div>
+    </section>
+
+    <section class="anime-bottom-cta">
+        <div><p class="anime-section-kicker">Ready when you are</p><h2 class="mt-2 text-2xl font-black text-white sm:text-3xl">Find your next cloud platform.</h2><p class="mt-2 text-sm text-slate-300">Browse the available categories and choose what works for you.</p></div>
+        <a href="#cloud-plans" class="anime-cta">Browse services <x-ri-arrow-right-line class="size-5" /></a>
     </section>
 
     {!! hook('pages.home') !!}
